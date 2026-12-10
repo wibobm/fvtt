@@ -1,0 +1,15 @@
+{
+  "name": "IPT Runner",
+  "version": "0.2.0",
+  "manifest_version": 1,
+  "author": "wibobm",
+  "description": "Roll Inspiration Pad Pro generators (.ipt files) and share the results with the table.",
+  "action": {
+    "title": "IPT Runner",
+    "icon": "/fvtt/ipt-runner-latest/icon.svg",
+    "popover": "/fvtt/ipt-runner-latest/index.html",
+    "width": 400,
+    "height": 600
+  },
+  "background_url": "/fvtt/ipt-runner-latest/background.html"
+}
