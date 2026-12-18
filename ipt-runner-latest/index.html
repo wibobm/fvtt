@@ -17,7 +17,7 @@
 `)):X,fe=O(this.header,"Header"),Se=O(this.footer,"Footer"),de=this;let oe;return{results:q,header:fe,footer:Se,title:this.title,get warnings(){return oe??=He([...de.warnings,...y.warnings]),oe},set warnings(X){oe=X},...M.lint?{lint:[...new Set([...this.lint(),...G,...y.lints].map(le))]}:{},...P?{trace:P}:{},...M.dice?{manualDice:F,dice:y.manual.report(),diceProblems:y.manual.bad}:{},...y.dbg?{debug:{events:y.dbg.events,truncated:y.dbg.truncated,sources:Object.fromEntries(this.files.map(X=>[X.file,X.source]))}}:{}}}}return{ENGINE_VERSION:ne,createMemoryLoader:ze,findByName:Ze,byLine:$t,Generator:it}})(),me["format.js"]=(function(){function Ne(Ae){return Ae.replace(/\n/g,`<br>
 `)}const Ce={nbsp:" ",amp:"&",lt:"<",gt:">",quot:'"',apos:"'"};function he(Ae){return Ae.replace(/<br\s*\/?>/gi,`
 `).replace(/<li[^>]*>/gi,`
-  - `).replace(/<\/(p|div|tr|ul|ol|h\d)>/gi,`
+  - `).replace(/<\/t[dh]>\s*(?=<t[dh][\s>])/gi," | ").replace(/<\/(p|div|tr|ul|ol|h\d|table|blockquote|dt|dd)>/gi,`
 `).replace(/<[^>]+>/g,"").replace(/&(#\d+|#x[0-9a-f]+|[a-z]+);/gi,(ge,ke)=>{if(ke[0]==="#"){const Re=ke[1].toLowerCase()==="x"?parseInt(ke.slice(2),16):parseInt(ke.slice(1),10);return Re<=1114111?String.fromCodePoint(Re):ge}return Ce[ke.toLowerCase()]??ge}).replace(/[ \t]+\n/g,`
 `).replace(/\n{3,}/g,`
 
